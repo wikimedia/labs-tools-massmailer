@@ -1,0 +1,31 @@
+{
+	"@metadata": {
+		"authors": [
+			"Saraiki",
+			"Tauqeerkhansurani"
+		]
+	},
+	"login-link-text": "لاگ ان",
+	"wiki-input-label": "وکی",
+	"wiki-input-description": "او Wikimedia منصوبے دا ڈومین جیندے ذریعے تساں ای میل بھیجݨا چاہندو",
+	"users-input-label": "ورتیندڑ",
+	"users-input-description": "او ورتیندڑ جیندوں تساں ای میل بھیجݨا چاہندو (فی سطر ہک ورتیندڑ ناں)۔",
+	"subject-input-label": "موضوع",
+	"subject-input-description": "ای میل دا موضوع۔",
+	"body-input-label": "باڈی",
+	"body-input-description": "ای میل دی باڈی",
+	"ccme-checkbox-label": "ساریاں میل دی ہک نقل میݙوں وی بھیجو",
+	"submit-text": "جمع کرواؤ",
+	"error-missing-wiki": "غلطی: \"ویکی\" فیلڈ ضروری ہے۔ اینکوں اون منصوبے تے سیٹ کرو جتھاں تساں کھاتہ بݨاوݨ آلا یا سیساپ او۔",
+	"error-unprivileged": "غلطی: تساں منتخب ویکی تے اجازت نی رکھدے۔ اوں منصوبے نوں استعمال کرو جتھاں تساں کھاتہ بݨاوݨ آلا یا سیساپ او۔",
+	"report-bug-link-text": "بگ دی رپورٹ کرو",
+	"logout-link-text": "لاگ آؤٹ",
+	"index-welcome-description": "MassMailer ہک اوزار ہے جیندے نال تساں ہک منصوبے کیتے ڈھیر ساریاں ای میلاں بھیج سڳدو۔",
+	"index-welcome-login": "لاگ اِن کرݨ کیتے، <a href=\"login\">ایتھے کلک کرو۔</a>",
+	"success-text": "کامیابی!",
+	"oauth-callback-failed-text": "OAuth callback ناکام تھی ڳیا۔ کیا کوکیز بند ہن؟",
+	"login-fail-text": "تہاݙی توثیق کرݨ دوران ہک غلطی تھی ڳئی۔ جے ایندا سلسلہ جاری رہوے، تاں <a href=\"{url}\" class=\"alert-link\">ٹاسک درج کرو۔</a>",
+	"login-success-text": "تساں کامیابی نال لاگ اِن تھی ڳئے او!",
+	"logout-text": "تساں لاگ آؤٹ تھی ڳئے او۔",
+	"save-text": "بچاؤ"
+}
